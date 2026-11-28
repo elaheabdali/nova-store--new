@@ -1,5 +1,9 @@
 # NOVA Store
 
+> **English summary** — NOVA Store is a bilingual (FA/EN, RTL/LTR) e-commerce storefront built with Next.js 16 App Router, React 19 and strict TypeScript. It pulls its catalog from FakeStoreAPI and includes search, category filtering, sorting, front-end pagination, a Zustand cart persisted to LocalStorage, light/dark themes via Context API, and localized SEO (metadata, Open Graph, sitemap, robots). Full documentation in Persian below.
+
+---
+
 فروشگاه عمومی NOVA با Next.js App Router و TypeScript. این پروژه مخزن مستقلی از `nova-admin` است و package، environment، build و Git history خودش را دارد.
 
 ## قابلیت‌ها
